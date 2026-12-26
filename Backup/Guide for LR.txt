@@ -1,0 +1,434 @@
+MILESTONE 2: LITERATURE REVIEW OF YOUR FINAL YEAR PROJECT
+REVISED COMPLETE GUIDE: VERIFIED REQUIREMENTS AND PRACTICAL WRITING METHOD
+Prepared for: Sulav Poudyal
+Module: 6CS007 - Project and Professionalism
+
+SOURCE DOCUMENTS
+1. Projects HandBook.pdf, version 4.6 (especially pp. 3-9, 19-20, 24, 27-28)
+2. Lecture 2 - Literature Review.pdf (30 slides; 6CS007, 2026/27, dated 8/10/2026)
+3. Lecture 2 - LiteratureReview.pdf (7 pages; condensed lecture with cybersecurity examples)
+
+IMPORTANT: This guide distinguishes official requirements from practical recommendations. Check Canvas and your supervisor for the deadline, any separate rubric, template, and word count. The three source documents do not specify a Milestone 2 word count or minimum paper count. The lecture PDFs are teaching materials, not standalone submission rubrics.
+
+============================================================
+1. OFFICIAL MILESTONE 2 REQUIREMENTS
+============================================================
+- Milestone 2 is the Literature Review section of your Final Year Project.
+- It is a FORMATIVE assessment.
+- Submit an electronic copy via Canvas.
+- Feedback will be provided.
+- It is not directly marked, but missing it affects your Project Management grade.
+- Submission dates are on the Canvas topic homepage.
+- This literature review becomes part of the foundation for the final project report.
+- The final report must include a literature review, artefact design/development/testing, conclusions and critical evaluation.
+- The final report is expected to be around 10,000 words; 8,000-12,000 is acceptable according to the handbook's assessment section. This is NOT a Milestone 2 word limit.
+- Milestone 1 proposal's 2,000-3,000 word guideline is NOT a Milestone 2 word limit.
+- Final project assessment criteria explicitly consider literature range, quality, relevance, comparison, evaluation, synthesis, discussion, understanding, and references/bibliography.
+- Project Management assessment considers milestones met, Gantt chart and supervisor meetings.
+
+============================================================
+2. PURPOSE OF THE LITERATURE REVIEW
+============================================================
+A literature review is NOT:
+- A long sequence of paper summaries.
+- Everything ever written on the subject.
+- A one-time activity that is never revisited.
+
+It IS:
+- Critical analysis of existing research.
+- Synthesis of findings into a coherent academic argument.
+- Identification and justification of a research gap.
+- Evidence to refine your research question, methods and design choices.
+- A foundation for the later artefact and evaluation.
+
+The handbook explicitly says that the literature review is the basis for answering the academic question, NOT the place to assert the final answer before building and evaluating the artefact.
+
+The FYP must address an academic issue/question, relate to the course, be practical and problem-solving, produce an artefact, follow a development lifecycle including testing, and justify tools and techniques.
+
+============================================================
+3. TWO PARTS THAT DEVELOPMENT PROJECTS MUST COVER
+============================================================
+A. ACADEMIC LITERATURE
+Investigate theories, concepts, frameworks, algorithms, methods, empirical findings, evaluation metrics, limitations, datasets and future work. Use journal papers, conference papers and appropriate books/standards. Look for theoretical/research gaps.
+
+B. EXISTING SYSTEMS AND PROJECTS
+Investigate real products, competitors, open-source projects, prototypes and comparable systems. Look at functionality, intended users, workflows, UI/UX, documented technology stacks, strengths, weaknesses and missing features. Look for practical gaps.
+
+Connect theoretical and practical gaps to explain what your proposed artefact will investigate or improve. Do not claim uniqueness simply because your exact proposed app name does not exist.
+
+============================================================
+4. STEP-BY-STEP ACADEMIC RESEARCH METHOD
+============================================================
+STEP 1: DEFINE THE TOPIC AND QUESTION
+- Start with your approved Milestone 1 academic question.
+- Narrow a broad topic to a specific problem, context and intended improvement.
+- Find survey/review papers; read recent papers' future-work and limitation sections.
+- Repeated limitations across independent papers can indicate a credible research gap, but evaluate their evidence.
+- Lecture example: broad 'small business management system' becomes a focused question about reducing stock-outs in small retail businesses in Kathmandu.
+
+STEP 2: PLAN KEYWORDS
+- List synonyms, related methods, target users, problems, outcome measures and application context.
+- Use AND/OR/NOT as appropriate.
+- Example terms: 'inventory management system', 'SME', 'stock-out reduction', 'web-based inventory', 'retail logistics'.
+- Record search queries and dates for reproducibility (recommended).
+
+STEP 3: SEARCH ACADEMIC DATABASES
+Lecture-listed databases: Google Scholar, IEEE Xplore, ScienceDirect, ACM Digital Library.
+- Prioritize directly relevant, credible, methodologically sound work.
+- Check peer review, journal/conference standing, author expertise and citation influence.
+- Scimago and citation counts may help, but high citations alone do not prove quality.
+- Balance foundational work with recent research where currency matters.
+- Save complete bibliographic details and accessible PDFs.
+
+STEP 4: READ CRITICALLY
+Ask for each source:
+- Argument: What is the central claim?
+- Evidence: Are the findings sufficiently supported?
+- Methodology: What design, methods, datasets, assumptions and biases are present?
+- Contribution: What does it confirm, challenge or extend?
+- Context: What does it omit, and does it generalize to your FYP context?
+
+THREE-PASS METHOD
+Pass 1: Scan title, abstract, introduction, conclusion, headings, figures and tables. Keep or reject.
+Pass 2: Read for problem, approach, methods, results and contribution; take notes.
+Pass 3: Deeply inspect the strongest sources, assumptions, methodological soundness, weaknesses and applicability.
+
+STEP 5: CHOOSE THE STRUCTURE
+- Thematic is recommended for FYP: group by key concepts, approaches or debates.
+- Chronological can show evolution within themes, but should not dominate as a paper-by-paper history.
+- Methodological grouping is useful when methods are the main comparison.
+
+STEP 6: BUILD A REVIEW MATRIX WHILE READING
+Official lecture columns: Paper Title | Author/Year | Venue/Credibility | Theme/Topic | Methodology | Key Findings | Gaps/Weaknesses.
+Recommended additions: Dataset | Metrics | Relevance to FYP | DOI/URL | Citation Key | Notes on Evidence Quality.
+The matrix is a recommended working tool; these documents do not say it must be submitted separately.
+
+============================================================
+5. ANALYZE SIMILAR SYSTEMS
+============================================================
+For each system investigate:
+- Name, purpose and intended users.
+- Main functionality and user workflow.
+- UI/UX and ease of use.
+- Technology stack ONLY if documented/verified.
+- Strengths and effective design patterns.
+- Weaknesses, risks, missing features and practical constraints.
+- What the findings mean for your proposed project.
+
+Compare systems side-by-side on common criteria, not just separate descriptions. Cite official product documentation, published evaluations, repositories or other verifiable evidence. Clearly distinguish observed facts from your interpretation.
+
+For cybersecurity projects ONLY, where relevant, also examine:
+- Threat model and protected assets.
+- Detection/prevention/monitoring capabilities.
+- Detection methods (rules, signatures, models, features).
+- Datasets and reported metrics.
+- False positives, precision, recall, detection rate, response time.
+- Deployment usability, scalability and evasion/abuse risks.
+- Standards/guidance: NIST, OWASP, MITRE ATT&CK, CVE/NVD as relevant.
+- Tools such as Wireshark, Nmap, OWASP ZAP, Burp Suite, Kali and Docker where appropriate.
+- Ethical rule: test only systems you own or are explicitly authorized to test.
+
+============================================================
+6. CRITICAL COMPARISON AND SYNTHESIS
+============================================================
+Weak: 'Author A found X. Author B found Y. Author C found Z.'
+Strong: 'Across studies, X is a recurring finding, although B reports a conflicting result under different conditions. This suggests a limitation in current evidence concerning Y.'
+
+A strong paragraph:
+1. Begins with YOUR analytical claim or theme.
+2. Introduces supporting evidence from multiple sources.
+3. Compares agreement, disagreement, assumptions and quality.
+4. Explains limitations or implications.
+5. Links the discussion to the academic question.
+
+Compare studies fairly: datasets, population/context, baselines, metrics, methodology and reporting quality can make headline numbers non-comparable. Do not claim a method is 'best' merely because one paper reports the highest accuracy.
+
+============================================================
+7. IDENTIFY AND JUSTIFY THE RESEARCH GAP
+============================================================
+THEORETICAL GAP: unresolved knowledge, methodological limitation, insufficient evaluation, contradictory findings, untested context, inadequate datasets or weak generalization.
+PRACTICAL GAP: limitations of available systems such as missing capabilities, usability, scalability, false positives, integration or accessibility.
+
+Evidence-based gap argument:
+1. State what existing research/systems have achieved.
+2. Show specific limitations with citations.
+3. Explain why these limitations matter in your project context.
+4. Define a focused, feasible gap rather than an exaggerated 'nothing exists' claim.
+5. State how your proposed artefact and later testing can investigate it.
+
+Do not treat future-work suggestions as automatically valid gaps; check whether subsequent studies have addressed them.
+
+============================================================
+8. RECOMMENDED MILESTONE 2 DOCUMENT OUTLINE
+============================================================
+NOTE: The following is a practical proposed structure, NOT an officially prescribed chapter template. Adjust headings to your topic and supervisor instructions.
+
+Title/identification information (project title, student details, supervisor, date, module as appropriate)
+
+2.1 Introduction
+- Context, academic question, scope and purpose of review.
+- Preview of themes and why they matter.
+
+2.2 Background and Theoretical Foundations
+- Necessary terminology, concepts, relevant frameworks and algorithms.
+- Avoid generic material unrelated to the question.
+
+2.3 Thematic Review of Academic Research
+- Theme A: approaches to the problem.
+- Theme B: methods/algorithms/architectures.
+- Theme C: evaluation evidence, datasets, metrics, results.
+- Theme D: limitations and unresolved debates.
+- Organize actual headings around YOUR topic.
+
+2.4 Cross-Study Critical Synthesis
+- Compare findings, methods, contexts, trade-offs and evidence quality.
+- Can be integrated into 2.3 instead of separate.
+
+2.5 Review of Existing Systems
+- Describe and evaluate relevant comparable systems.
+- Support features and limitations with evidence.
+
+2.6 Comparative System Analysis
+- Compare systems using consistent criteria.
+- Identify the practical gap and implications for requirements.
+
+2.7 Research Gap and Project Justification
+- Explicitly identify supported academic and practical gaps.
+- Explain their importance and how the proposed project addresses them.
+
+2.8 Implications for Proposed Artefact and Evaluation
+- Discuss promising methods, constraints, potential requirements, and evaluation measures.
+- Distinguish justified choices from ideas needing further testing.
+
+2.9 Conclusion
+- Summarize themes, synthesis and gap.
+- Explain how this provides a foundation for subsequent design and testing.
+- Do not prematurely claim to have answered the final academic question.
+
+References / Bibliography
+- Complete, consistent references for every cited source.
+- Handbook proposal guidance calls for alphabetically arranged Harvard-style references; follow current university/Canvas guidance for the Milestone 2 submission.
+
+============================================================
+9. REFERENCING, WRITING AND INTEGRITY
+============================================================
+- Cite non-original ideas, findings, quotations, system descriptions and external technical claims.
+- Paraphrase accurately, not by merely replacing a few words.
+- Quote sparingly, with quotation marks and citations.
+- Use clear topic sentences and signposting ('In contrast', 'Similarly', 'A key theme').
+- Keep the argument flowing from broad context to specific evidence and gap (the lecture's funnel structure).
+- Use Zotero or Mendeley for reference management.
+- Semantic Scholar and Connected Papers can accelerate discovery, not replace reading and critical judgment.
+- Verify every paper, author, year, DOI, result and citation. Never fabricate sources.
+- Avoid plagiarism and follow university academic-integrity and AI-use rules.
+
+============================================================
+10. WHAT IS AND IS NOT REQUIRED NOW
+============================================================
+Milestone 2 requires a literature review section submitted electronically to Canvas.
+It is NOT the milestone for a completed application, final prototype, full implementation, complete test results, or entire final report.
+Other handbook milestones:
+- M1: Project Proposal Report.
+- M2: Literature Review section.
+- M3: Artefact Design and Test Plan.
+- M4: Professionalism section and early prototype.
+- M5: Draft report and advanced artefact.
+- M6: Final report and final artefact (summative).
+
+Your review should nonetheless inform later requirements, design, methods and testing.
+
+============================================================
+11. WORD COUNT, PAPER COUNT AND SUBMISSION UNCERTAINTIES
+============================================================
+OFFICIALLY STATED:
+- M2: no word count stated in these three files.
+- M2: no minimum number of papers stated in these three files.
+- M2: electronic submission via Canvas; deadline on Canvas.
+- Final report: around 10,000 words, 8,000-12,000 acceptable (the handbook's appendix contains an apparent typo in one rendering; the earlier assessment section clearly gives 8,000-12,000).
+- M1 proposal: about 2,000-3,000 words, not applicable as M2 limit.
+
+OPTIONAL PLANNING TARGETS, NOT UNIVERSITY REQUIREMENTS:
+- Initial pool: roughly 15-25 relevant sources before prioritization.
+- Draft length: perhaps 2,500-3,500 words for some development projects, adjusted for complexity and supervisor advice.
+- Compare a manageable number of directly relevant systems; quality is more important than arbitrary quantity.
+
+CONFIRM ON CANVAS/WITH SUPERVISOR:
+- Exact due date/time.
+- Whether a separate M2 template/rubric exists.
+- Required file format, naming and chapter numbering.
+- Any specified word count, paper count or system count.
+- Current referencing/AI-use guidance.
+
+============================================================
+12. ACTION CHECKLIST
+============================================================
+PREPARE
+[ ] Confirm approved academic question and project scope from M1.
+[ ] Confirm deadline, format and supervisor expectations.
+[ ] Define themes and search terms.
+[ ] Set up reference manager and review matrix.
+
+RESEARCH
+[ ] Search Google Scholar, IEEE Xplore, ScienceDirect, ACM DL as appropriate.
+[ ] Select credible, relevant foundational and recent work.
+[ ] Read with three passes.
+[ ] Extract methods, results, evidence, limitations and relevance.
+[ ] Check future-work claims against later research.
+
+SYSTEMS
+[ ] Identify comparable products, prototypes and open-source systems.
+[ ] Verify features, workflows and documented technologies.
+[ ] Compare strengths, weaknesses and practical gaps.
+[ ] Respect ethical authorization for any hands-on testing.
+
+ANALYZE
+[ ] Group research into themes.
+[ ] Compare rather than list studies.
+[ ] Evaluate methods, metrics, contexts and evidence quality.
+[ ] Establish supported theoretical and practical gaps.
+[ ] Link findings to planned artefact and evaluation.
+
+WRITE AND CHECK
+[ ] Write introduction, themes, systems, synthesis, gap and conclusion.
+[ ] Start paragraphs with arguments, not author-by-author summaries.
+[ ] Support claims with accurate citations.
+[ ] Use consistent Harvard-style references per applicable guidance.
+[ ] Check grammar, structure, relevance and originality.
+[ ] Seek supervisor feedback where feasible.
+[ ] Submit electronic copy to Canvas on time.
+[ ] Keep the work for revision into final dissertation.
+
+============================================================
+13. FINAL QUALITY TEST
+============================================================
+Before submitting, ask:
+1. Is my academic question unmistakably clear?
+2. Does each section directly support it?
+3. Have I searched appropriate credible sources?
+4. Have I critically evaluated methods, evidence and limitations?
+5. Have I compared and synthesized multiple studies?
+6. Have I reviewed comparable existing systems?
+7. Have I established both theoretical and practical gaps where relevant?
+8. Is my research gap specific, evidenced and feasible?
+9. Do my findings justify the proposed artefact and later testing?
+10. Are all references genuine, accurate and consistently formatted?
+11. Is the writing coherent, thematic and professionally presented?
+12. Have I met Canvas/supervisor-specific submission instructions?
+
+BOTTOM LINE
+Milestone 2 must show that the proposed FYP rests on credible academic research and informed analysis of existing solutions. Its strongest outcome is a clear, evidence-based argument identifying what is known, what remains unresolved, why that matters, and how the proposed project will investigate the gap.
+
+SOURCE TRACEABILITY
+Projects HandBook.pdf: p.3-4 project/artefact/academic-question requirements; p.6-8 milestones, formative status, Canvas and final report word count; p.19-20 proposal vs full literature review and Harvard references; p.24 final-report literature review expectations; p.27-28 final marking considerations.
+Lecture 2 - Literature Review.pdf: slides 3-5 purpose and two halves; 7-16 research method and matrix; 18-20 systems analysis; 22-23 research tools; 25-29 writing, synthesis and checklist.
+Lecture 2 - LiteratureReview.pdf: pp.1-4 consolidated academic research guidance; pp.5-6 system and cybersecurity analysis/tools; p.7 writing and final checklist.
+
+============================================================
+14. SOURCE-ACCURACY NOTES AND IMPORTANT DISTINCTIONS
+============================================================
+The two Lecture 2 PDFs agree on the core process: define a focused question,
+search and judge sources, read critically, organize by themes, compare academic
+research and existing systems, synthesize evidence, and identify a justified gap.
+The 7-page document is a condensed restatement, NOT an independent official
+Milestone 2 rubric. It adds examples about cybersecurity and phishing detection
+that are relevant only if the project is in that field.
+
+The handbook is the authority in these supplied files for milestone status,
+submission and final-project expectations. The lecture is the authority for the
+recommended literature-review research and writing method. Neither provides a
+mandatory 2.1-2.9 chapter template, mandatory standalone matrix submission,
+minimum of 15 papers, requirement to review five systems, or 2,500-3,500-word
+Milestone 2 limit. Those are planning choices, not official rules.
+
+The handbook's appendix on p.24 prints an inconsistent range ("8000 - 1200").
+The assessment section across pp.7-8 clearly states 8,000-12,000 words for
+THE FINAL REPORT, not Milestone 2. Use that clearer statement and ask the
+supervisor if any newer guidance differs.
+
+The handbook's proposal section on pp.19-20 describes initial research as
+an early overview, possibly like an annotated bibliography; it explicitly says
+this is NOT a full literature review. Do not copy the proposal's list-of-sources
+format as the entire Milestone 2 literature review. For the literature review,
+compare, contrast, evaluate, and discuss relevant evidence (handbook p.24).
+
+The lecture's advice to read future-work sections and look for recurring
+limitations is a discovery technique, not proof by itself that a gap remains.
+The lecture's citation-count and venue-ranking heuristics likewise do not
+replace judging methods, evidence quality, and relevance.
+
+============================================================
+15. PRACTICAL WRITING BLUEPRINT (RECOMMENDED, NOT MANDATORY)
+============================================================
+A. Write one sentence stating the approved academic question and intended
+   context, then select 3-5 themes that directly bear on that question.
+B. For each theme, make a claim; cite and compare multiple relevant studies;
+   examine methods, datasets, measures, assumptions, contradictory findings,
+   limitations, and relevance to the proposed artefact.
+C. Review real comparable systems using consistent categories: users,
+   functionality, workflow, UI/UX, strengths, weaknesses, and verified
+   technologies. Label unverified implementation details as unknown.
+D. Build a side-by-side comparison of systems. Explain what is genuinely
+   missing, limited, or difficult in the context of your intended users.
+E. Combine the academic and practical evidence into a specific gap statement:
+   current evidence/capability; supported limitation; why it matters here;
+   feasible improvement to investigate; and how later evaluation will test it.
+F. State what the review suggests for requirements, approach and evaluation,
+   without claiming that the future prototype has already proven the answer.
+G. Check that every factual claim has a reliable citation, every citation has
+   a corresponding complete reference, and the text does more than summarize.
+
+EXAMPLE OF CRITICAL SYNTHESIS (ILLUSTRATIVE, NOT A RESEARCH FINDING):
+"Existing symptom-assessment studies use different datasets and evaluation
+metrics, so their reported performance cannot be compared directly. Evidence
+from controlled datasets may not generalize to multilingual or low-connectivity
+settings. The project should therefore define a local evaluation protocol
+before selecting a method." This is a writing model only; replace it with
+verified claims and real citations before including it in submitted work.
+
+============================================================
+16. PROJECT-SPECIFIC ADAPTATION: HEALTHCARE APPLICATION (OPTIONAL)
+============================================================
+If the approved FYP concerns a healthcare or symptom-assessment application:
+- Academic themes might include symptom assessment, clinical decision support,
+  user-centred design, safety, privacy, accessibility, and evaluation methods.
+- Existing-system comparisons might examine Ada Health, MyChart, Hamro Doctor,
+  Mero Doctor and Hamro Patro Health, but include each only if it is genuinely
+  comparable and its relevant features can be substantiated.
+- Distinguish medical-information, appointment-booking, teleconsultation and
+  patient-portal functions; these are not automatically interchangeable.
+- Do not invent diagnostic accuracy, technology stacks, clinical validation,
+  privacy guarantees or unavailable features. Use official documentation and
+  independent evaluations where available.
+- Treat safety-sensitive claims carefully: a literature review should identify
+  limitations and evaluation needs, not imply that an untested artefact is a
+  clinically validated diagnostic tool.
+- The number of systems or papers is not fixed by the supplied documents.
+
+============================================================
+17. FINAL SOURCE MAP
+============================================================
+SOURCE A: Projects HandBook.pdf, version 4.6
+- pp.3-4: academic question, artefact, lifecycle, testing, project management.
+- p.5: ethics review and restrictions on ethically risky activities.
+- pp.6-8: milestones, Canvas submission, formative status, final-report length.
+- pp.19-20: proposal's initial research versus full literature review;
+  Harvard-style alphabetical references in the proposal guidance.
+- p.24: typical FINAL report structure; literature review compares, contrasts,
+  evaluates and discusses, and does not itself answer the academic question.
+- pp.27-28: final project marking considerations, including literature range,
+  relevance, evaluation, synthesis, understanding and bibliography.
+SOURCE B: Lecture 2 - Literature Review.pdf (30 slides)
+- slides 3-5: purpose and academic/system halves.
+- slides 7-16: question, search, credibility, reading, structure, matrix.
+- slides 18-20: similar systems, checklist, TripAdvisor example.
+- slides 22-23: reference managers and research assistants.
+- slides 25-29: funnel structure, synthesis, citations, checklist.
+SOURCE C: Lecture 2 - LiteratureReview.pdf (7 pages)
+- pp.1-2: purpose, two halves and cybersecurity context.
+- pp.3-4: academic search, critical reading, three passes, matrix.
+- pp.5-6: existing systems, TripAdvisor and phishing examples, tools.
+- p.7: funnel structure, synthesis, writing and final checklist.
+
+This guide is an explanatory synthesis of the three supplied documents.
+It is not itself an official university-issued rubric. Where Canvas or your
+supervisor publishes newer, project-specific instructions, follow those.
