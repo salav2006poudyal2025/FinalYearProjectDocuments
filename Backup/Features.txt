@@ -1,0 +1,53 @@
+Patient Features
+
+Account Setup by Admin: Hospital admins create accounts to ensure all patients are verified and secure. However, only patients themselves can log in and edit their personal profile information.
+
+Smart Symptom Triage: Patients enter their symptoms, allergies, and current medications. when patients start chatting with AI, AI chatbot can read this data and we can receive one of four clear recommendations: Home Self-Care, Nearby Pharmacy Visit, Doctor Consultation, or Immediate Hospital Care.
+ 
+Personalized AI Guidance: After logging in, patients can also add and edit their profile, allergies, current medications, and medical documents. The system checks this saved information to provide tailored, safety-focused advice across four possible recommendations: Home Self-Care, Nearby Pharmacy Visit, Doctor Consultation, or Immediate Hospital Care.
+
+Action-Oriented Advice (No Diagnosis): The system guides patients on their next steps rather than diagnosing illnesses or prescribing drugs. It provides home-care tips, finds nearby pharmacies, and, if a doctor consultation is needed, displays hospital admin-created doctors (or displays "Doctor Not Found" if no match is available). In an emergency, it triggers an SOS option that recommends the hospital emergency number set by the admin or uses the patient's live location to find other hospitals.
+
+Health Record Vault (Document Upload): Patients can upload photos or PDFs of lab reports, prescriptions, and X-rays as files to organize their records.
+
+Appointment Requests: Patients can request appointments with listed doctors at their hospital. During the request, patients must enter notes along with the preferred date, day, and time for the appointment.
+
+Secure Record Sharing: Patients can select and share specific documents with doctors listed on that hospital.
+
+Location Finder ("Emergency" Page): Uses local maps on a dedicated "Emergency" page to pinpoint nearby pharmacies or, during an emergency, find nearby hospitals for the user.
+
+Emergency Support: In an emergency, patients can click a button to choose between finding other hospitals or calling the hospital emergency number set by the hospital admin. They can also share their records with anyone via secure links if they choose to do so.
+
+
+
+
+
+Doctor Features
+
+Doctor Account Management: Admins create, edit, or remove doctor accounts. Doctors can only log in using the username and password provided by admins. Once logged in, they can view which patients have shared documents with them, write notes to patients on the "Clinical Updates Page," and manage appointments by accepting or declining them. If declined, the doctor must write a clear note explaining the reason for the decline, stating when the patient can request another appointment, and providing any other helpful guidance.
+
+Protected Access: Doctors can only view records for patients on their hospital patient list who have explicitly granted them permission.
+
+Patient History Review: Doctors can review shared medical records, medications, allergies, and other information that patients have authorized them to access.
+
+Appointment Controls: Doctors can view, accept, or decline patient appointment requests. If declined, the doctor must write a clear note explaining the reason for the decline, stating when the patient can request another appointment, and providing any other helpful guidance. Once declined, the patient can view the reason for the decline and use the doctor's note as a reference when booking a new appointment. Doctors can view details such as the specific date, day, and time an appointment request was submitted before choosing to accept or decline it.
+
+Clinical Updates: Doctors can add consultation notes, such as a summary of results, reports, or prescriptions (in text form), on a separate page titled the "Clinical Updates Page." Patients can view these notes, along with the date, day, and time they were added, and have the option to save or delete them according to their preference.
+
+Shared Document Viewing: Doctors can securely view only the specific files shared by the patient.
+
+
+
+
+
+
+
+Admin Features
+
+Doctor Account Management: Admins can view, add, edit, or remove doctor accounts.
+
+Patient Account Management: Admins can view, create, and delete patient accounts, but they cannot edit a patient's personal profile information.
+
+Hospital Department Management: Admins can view, add, edit, or remove hospital departments and manage doctors by department.
+
+Emergency Contact Management: Admins can add, edit, or remove emergency phone numbers provided for patients who need them in emergency situations.
